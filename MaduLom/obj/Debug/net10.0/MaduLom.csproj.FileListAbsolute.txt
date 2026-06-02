@@ -1,0 +1,15 @@
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\bin\Debug\net10.0\MaduLom.exe
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\bin\Debug\net10.0\MaduLom.deps.json
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\bin\Debug\net10.0\MaduLom.runtimeconfig.json
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\bin\Debug\net10.0\MaduLom.dll
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\bin\Debug\net10.0\MaduLom.pdb
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.AssemblyInfo.cs
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.sourcelink.json
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.dll
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\refint\MaduLom.dll
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.pdb
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\MaduLom.genruntimeconfig.cache
+C:\Users\opilane\source\repos\stennu420\Minu-Digitaalne-Retseptiraamat\MaduLom\MaduLom\obj\Debug\net10.0\ref\MaduLom.dll
